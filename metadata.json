@@ -1,0 +1,6 @@
+{
+  "name": "Smart Bobines PRO",
+  "description": "Application de gestion de stock de bobines SEBN-TN avec contrôle d'accès utilisateur et administrateur, palettes FIFO, tableau de bord et historique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

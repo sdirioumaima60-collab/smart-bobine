@@ -1,0 +1,1493 @@
+{
+  "users": [
+    {
+      "id": "u-1",
+      "username": "admin",
+      "name": "Admin",
+      "role": "admin",
+      "passwordHash": "78fd1a7f27aa4d7f8b0df0f4231fc196113461c01e80db6399ea5592f22f1517",
+      "salt": "ba0c79c1843955b52270423972a23211",
+      "createdAt": "2026-06-24T17:44:32.068Z"
+    },
+    {
+      "id": "u-2",
+      "username": "operator",
+      "name": "Opérateur SEBN",
+      "role": "user",
+      "passwordHash": "f9f4b8b18971f0ae7c91a20aaea5136f754cda5dd68963746c66d0fd35091f8a",
+      "salt": "40eb3ac92af38ef7bf7d609eff5a6a19",
+      "createdAt": "2026-06-24T17:44:32.068Z"
+    }
+  ],
+  "bobines": [
+    {
+      "id": 1782323245740,
+      "ref": "559699",
+      "pid": 1,
+      "slot": 1,
+      "reserve": true,
+      "dateTicket": "2026-06-25",
+      "numTicket": "666"
+    },
+    {
+      "id": 1782327445213,
+      "ref": "123456",
+      "pid": 19,
+      "slot": 2,
+      "dateTicket": "2026-06-24",
+      "numTicket": "TK-20260624-2795",
+      "reserve": false
+    }
+  ],
+  "palettes": [
+    {
+      "id": 1,
+      "code": "PAL-01",
+      "slots": [
+        1782323245740,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 2,
+      "code": "PAL-02",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 3,
+      "code": "PAL-03",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 4,
+      "code": "PAL-04",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 5,
+      "code": "PAL-05",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 6,
+      "code": "PAL-06",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 7,
+      "code": "PAL-07",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 8,
+      "code": "PAL-08",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 9,
+      "code": "PAL-09",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 10,
+      "code": "PAL-10",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 11,
+      "code": "PAL-11",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 12,
+      "code": "PAL-12",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 13,
+      "code": "PAL-13",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 14,
+      "code": "PAL-14",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 15,
+      "code": "PAL-15",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 16,
+      "code": "PAL-16",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 17,
+      "code": "PAL-17",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 18,
+      "code": "PAL-18",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 19,
+      "code": "PAL-19",
+      "slots": [
+        null,
+        "123456",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 20,
+      "code": "PAL-20",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 21,
+      "code": "PAL-21",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 22,
+      "code": "PAL-22",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 23,
+      "code": "PAL-23",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 24,
+      "code": "PAL-24",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 25,
+      "code": "PAL-25",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 26,
+      "code": "PAL-26",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 27,
+      "code": "PAL-27",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 28,
+      "code": "PAL-28",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 29,
+      "code": "PAL-29",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 30,
+      "code": "PAL-30",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 31,
+      "code": "PAL-31",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 32,
+      "code": "PAL-32",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 33,
+      "code": "PAL-33",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 34,
+      "code": "PAL-34",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 35,
+      "code": "PAL-35",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 36,
+      "code": "PAL-36",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 37,
+      "code": "PAL-37",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 38,
+      "code": "PAL-38",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 39,
+      "code": "PAL-39",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 40,
+      "code": "PAL-40",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 41,
+      "code": "PAL-41",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 42,
+      "code": "PAL-42",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 43,
+      "code": "PAL-43",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 44,
+      "code": "PAL-44",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 45,
+      "code": "PAL-45",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 46,
+      "code": "PAL-46",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 47,
+      "code": "PAL-47",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 48,
+      "code": "PAL-48",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 49,
+      "code": "PAL-49",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 50,
+      "code": "PAL-50",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 51,
+      "code": "PAL-51",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 52,
+      "code": "PAL-52",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 53,
+      "code": "PAL-53",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 54,
+      "code": "PAL-54",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 55,
+      "code": "PAL-55",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 56,
+      "code": "PAL-56",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 57,
+      "code": "PAL-57",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 58,
+      "code": "PAL-58",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 59,
+      "code": "PAL-59",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 60,
+      "code": "PAL-60",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 61,
+      "code": "PAL-61",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 62,
+      "code": "PAL-62",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 63,
+      "code": "PAL-63",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 64,
+      "code": "PAL-64",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 65,
+      "code": "PAL-65",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 66,
+      "code": "PAL-66",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 67,
+      "code": "PAL-67",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 68,
+      "code": "PAL-68",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 69,
+      "code": "PAL-69",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": 70,
+      "code": "PAL-70",
+      "slots": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "historique": [
+    {
+      "id": "log-1782327445213-0g8",
+      "type": "RETOUR_MACHINE→PAL-19",
+      "ref": "123456",
+      "palette": "CM39 ➔ PAL-19",
+      "date": "24/06/2026 18:57:25",
+      "dateTicket": "2026-06-24",
+      "numTicket": "N/A",
+      "username": "Oussema Sdiri (Admin)"
+    },
+    {
+      "id": "log-1782325424519-1m0",
+      "type": "DISTRIBUTION→CM39",
+      "ref": "123456",
+      "palette": "PAL-09",
+      "date": "24/06/2026 18:23:44",
+      "dateTicket": "2000-05-12",
+      "numTicket": "99999",
+      "username": "Oussema Sdiri (Admin)"
+    },
+    {
+      "id": "log-1782325402678-71v",
+      "type": "DEMANDE_APPEL→CM39",
+      "ref": "123456",
+      "palette": "PAL-09",
+      "date": "24/06/2026 18:23:22",
+      "dateTicket": "2000-05-12",
+      "numTicket": "99999",
+      "username": "Opérateur SEBN"
+    },
+    {
+      "id": "log-1782325231444-rsb",
+      "type": "AJOUT",
+      "ref": "123456",
+      "palette": "PAL-09",
+      "date": "24/06/2026 18:20:31",
+      "dateTicket": "2000-05-12",
+      "numTicket": "99999",
+      "username": "Oussema Sdiri (Admin)"
+    },
+    {
+      "id": "log-1782324824755-1da",
+      "type": "DISTRIBUTION→CM31",
+      "ref": "9999",
+      "palette": "PAL-01",
+      "date": "24/06/2026 18:13:44",
+      "dateTicket": "65666-05-05",
+      "numTicket": "gg",
+      "username": "Oussema Sdiri (Admin)"
+    },
+    {
+      "id": "log-1782324788624-0pc",
+      "type": "DEMANDE_APPEL→CM31",
+      "ref": "9999",
+      "palette": "PAL-01",
+      "date": "24/06/2026 18:13:08",
+      "dateTicket": "65666-05-05",
+      "numTicket": "gg",
+      "username": "Opérateur SEBN"
+    },
+    {
+      "id": "log-1782324030737-e3q",
+      "type": "APPEL→CM48",
+      "ref": "559699",
+      "palette": "PAL-01",
+      "date": "24/06/2026 18:00:30",
+      "dateTicket": "2026-06-25",
+      "numTicket": "666",
+      "username": "Opérateur SEBN"
+    },
+    {
+      "id": "log-1782323947033-uw7",
+      "type": "AJOUT",
+      "ref": "9999",
+      "palette": "PAL-01",
+      "date": "24/06/2026 17:59:07",
+      "dateTicket": "65666-05-05",
+      "numTicket": "gg",
+      "username": "Opérateur SEBN"
+    },
+    {
+      "id": "log-1782323245740-rrn",
+      "type": "AJOUT",
+      "ref": "559699",
+      "palette": "PAL-01",
+      "date": "24/06/2026 17:47:25",
+      "dateTicket": "2026-06-25",
+      "numTicket": "666",
+      "username": "Opérateur SEBN"
+    }
+  ],
+  "stockMachines": {
+    "CM1": 0,
+    "CM2": 0,
+    "CM3": 0,
+    "CM4": 0,
+    "CM5": 0,
+    "CM6": 0,
+    "CM7": 0,
+    "CM8": 0,
+    "CM9": 0,
+    "CM10": 0,
+    "CM11": 0,
+    "CM12": 0,
+    "CM13": 0,
+    "CM14": 0,
+    "CM15": 0,
+    "CM16": 0,
+    "CM17": 0,
+    "CM18": 0,
+    "CM19": 0,
+    "CM20": 0,
+    "CM21": 0,
+    "CM22": 0,
+    "CM23": 0,
+    "CM24": 0,
+    "CM25": 0,
+    "CM26": 0,
+    "CM27": 0,
+    "CM28": 0,
+    "CM29": 0,
+    "CM30": 0,
+    "CM31": 1,
+    "CM32": 0,
+    "CM33": 0,
+    "CM34": 0,
+    "CM35": 0,
+    "CM36": 0,
+    "CM37": 0,
+    "CM38": 0,
+    "CM39": 0,
+    "CM40": 0,
+    "CM41": 0,
+    "CM42": 0,
+    "CM43": 0,
+    "CM44": 0,
+    "CM45": 0,
+    "CM46": 0,
+    "CM47": 0,
+    "CM48": 1,
+    "CM49": 0,
+    "CM50": 0,
+    "CM51": 0,
+    "CM52": 0,
+    "CM53": 0,
+    "CM54": 0,
+    "CM55": 0
+  },
+  "notifications": [
+    {
+      "id": "notif-1782325402678-a4z",
+      "type": "appel",
+      "ref": "123456",
+      "machineName": "CM39",
+      "operatorName": "Opérateur SEBN",
+      "date": "24/06/2026 18:23:22",
+      "numTicket": "99999",
+      "paletteCode": "PAL-09",
+      "slot": 1,
+      "read": true,
+      "status": "confirmed"
+    },
+    {
+      "id": "notif-1782324788645-u11",
+      "type": "appel",
+      "ref": "9999",
+      "machineName": "CM31",
+      "operatorName": "Opérateur SEBN",
+      "date": "24/06/2026 18:13:08",
+      "numTicket": "gg",
+      "paletteCode": "PAL-01",
+      "slot": 2,
+      "read": true,
+      "status": "confirmed"
+    },
+    {
+      "id": "notif-1782324030737-bej",
+      "type": "appel",
+      "ref": "559699",
+      "machineName": "CM48",
+      "operatorName": "Opérateur SEBN",
+      "date": "24/06/2026 18:00:30",
+      "numTicket": "666",
+      "paletteCode": "PAL-01",
+      "slot": 1,
+      "read": true
+    }
+  ]
+}
